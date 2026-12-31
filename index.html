@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#160f2d" />
+  <title>Приглашение на бал Алисы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky-glow" aria-hidden="true"></div>
+  <div class="sparkle-layer" id="sparkles" aria-hidden="true"></div>
+  <div class="petal-layer" id="petals" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="В начало">✧ A ✧</a>
+    <a class="top-link" href="#details">Приглашение на бал</a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="moon moon-one"></div>
+      <div class="moon moon-two"></div>
+      <div class="hero-ornament ornament-left">✧</div>
+      <div class="hero-ornament ornament-right">✦</div>
+
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span>✦</span> однажды в сказочном королевстве <span>✦</span></p>
+        <h1 class="gold-title">Приглашение</h1>
+        <p class="hero-subtitle">на волшебный праздник</p>
+        <div class="divider"><span>❦</span></div>
+        <p class="hero-dedication">в честь дня рождения<br><strong>прекрасной принцессы Алисы</strong></p>
+      </div>
+
+      <div class="letter-wrap" id="letterWrap">
+        <div class="letter-hint" id="letterHint">Нажми на письмо, чтобы открыть <span>↓</span></div>
+        <button class="letter" id="openLetter" aria-label="Открыть приглашение">
+          <div class="letter-flap"></div>
+          <div class="letter-paper">
+            <div class="paper-corner corner-tl">❦</div><div class="paper-corner corner-br">❦</div>
+            <p class="paper-small">Ваше присутствие — честь для королевства</p>
+            <p class="paper-title">Вы приглашены!</p>
+            <p class="paper-text">Вас ждёт день, полный чудес,<br>улыбок и волшебства.</p>
+            <span class="paper-seal">A</span>
+          </div>
+          <div class="envelope-front"><span class="envelope-monogram">A</span></div>
+          <div class="envelope-shine"></div>
+        </button>
+      </div>
+      <a class="scroll-cue" href="#details"><span>Листай сказку</span><i>⌄</i></a>
+    </section>
+
+    <section class="details section" id="details">
+      <div class="section-frame">
+        <div class="section-heading reveal">
+          <p class="eyebrow">королевский указ</p>
+          <h2 class="gold-title">Бал в честь Алисы</h2>
+          <p class="intro">В этот день сказка станет реальностью — и нам очень хочется разделить это волшебство с тобой.</p>
+        </div>
+
+        <div class="details-scene">
+          <div class="floating-lantern lantern-a">✧</div>
+          <div class="floating-lantern lantern-b">✦</div>
+          <div class="carriage" aria-hidden="true">
+            <svg viewBox="0 0 300 180" role="img" aria-label="Сказочная карета">
+              <defs>
+                <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#fff0b0"/><stop offset=".45" stop-color="#d6a64f"/><stop offset="1" stop-color="#8d5a22"/>
+                </linearGradient>
+                <linearGradient id="purple" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#c5a6ff"/><stop offset="1" stop-color="#60429a"/>
+                </linearGradient>
+              </defs>
+              <path d="M92 75 Q105 30 151 38 Q187 40 202 75 L192 103 L104 103 Z" fill="url(#purple)" stroke="url(#gold)" stroke-width="4"/>
+              <path d="M112 73 Q115 48 146 48 Q175 48 181 73 Z" fill="#17102e" stroke="#f4d98d" stroke-width="2"/>
+              <path d="M96 78 Q68 85 67 111 Q67 133 102 134 L202 134 Q230 130 226 109 L203 78" fill="url(#purple)" stroke="url(#gold)" stroke-width="4"/>
+              <path d="M104 95 L196 95 M105 115 L204 115" stroke="#f4d98d" stroke-width="2" opacity=".8"/>
+              <path d="M80 109 Q54 103 43 124 Q63 143 91 134 M217 111 Q242 102 258 123 Q241 143 219 134" fill="none" stroke="url(#gold)" stroke-width="4"/>
+              <circle cx="92" cy="142" r="22" fill="#24183d" stroke="url(#gold)" stroke-width="5"/>
+              <circle cx="92" cy="142" r="8" fill="none" stroke="#f4d98d" stroke-width="2"/>
+              <circle cx="209" cy="142" r="22" fill="#24183d" stroke="url(#gold)" stroke-width="5"/>
+              <circle cx="209" cy="142" r="8" fill="none" stroke="#f4d98d" stroke-width="2"/>
+              <path d="M149 34 L155 18 L161 34 L177 40 L161 45 L155 61 L149 45 L133 40 Z" fill="url(#gold)"/>
+              <path d="M40 154 Q150 168 260 154" fill="none" stroke="#bfa0ee" stroke-width="2" opacity=".7"/>
+            </svg>
+          </div>
+
+          <div class="event-cards">
+            <article class="event-card reveal">
+              <div class="card-icon">✧</div><p class="card-label">Когда</p>
+              <h3>14 января 2027</h3><p>Четверг, день чудес</p>
+            </article>
+            <article class="event-card reveal">
+              <div class="card-icon">☾</div><p class="card-label">Во сколько</p>
+              <h3>17:00</h3><p>Будем ждать тебя вовремя</p>
+            </article>
+            <article class="event-card reveal">
+              <div class="card-icon">⌖</div><p class="card-label">Где</p>
+              <h3>«Терем»</h3><p>улица Стрельбище Динамо, 10</p>
+            </article>
+          </div>
+        </div>
+        <div class="bottom-flourish">✦ ───── ❦ ───── ✦</div>
+      </div>
+    </section>
+
+    <section class="countdown-section section" id="countdown">
+      <div class="countdown-stars" aria-hidden="true">✦　✧　⋆　✧　✦</div>
+      <div class="countdown-content reveal">
+        <p class="eyebrow">время до волшебства</p>
+        <h2 class="gold-title">Скоро встретимся!</h2>
+        <p class="intro">До начала нашего сказочного дня осталось…</p>
+        <div class="countdown" id="countdownTimer">
+          <div class="time-unit"><span id="days">000</span><small>дней</small></div>
+          <b>:</b><div class="time-unit"><span id="hours">00</span><small>часов</small></div>
+          <b>:</b><div class="time-unit"><span id="minutes">00</span><small>минут</small></div>
+          <b>:</b><div class="time-unit"><span id="seconds">00</span><small>секунд</small></div>
+        </div>
+        <p class="countdown-note" id="countdownNote">Каждая звёздочка уже отсчитывает мгновения ✨</p>
+      </div>
+      <div class="flower-border" aria-hidden="true">
+        <span>✿</span><span>❀</span><span>✾</span><span>✿</span><span>❀</span><span>✾</span><span>✿</span>
+      </div>
+    </section>
+
+    <section class="memory-section section" id="memory">
+      <div class="memory-layout">
+        <div class="photo-frame reveal">
+          <!-- ЗАМЕНИ photo-placeholder на <img src="alice.jpg" alt="Алиса" class="alice-photo"> -->
+          <img src="alice.jpg" alt="Алиса" class="alice-photo">
+            <span class="photo-star">✦</span>
+            <span class="photo-camera">♡</span>
+            <strong></strong>
+            <small></small>
+            <span class="photo-star star-bottom">✧</span>
+          </div>
+        </div>
+        <div class="quote-copy reveal">
+          <p class="eyebrow">маленькое чудо большого дня</p>
+          <div class="quote-mark">“</div>
+          <blockquote class="gold-title">У каждого волшебства есть своё имя. В этот день оно звучит — Алиса.</blockquote>
+          <div class="divider"><span>❦</span></div>
+          <p class="quote-caption">Пусть этот день станет страницей самой красивой сказки — с добрыми сердцами, искренним смехом и сияющими воспоминаниями.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section section">
+      <div class="final-frame reveal">
+        <div class="crown">♕</div>
+        <p class="eyebrow">и жили они… в ожидании чудес</p>
+        <h2 class="gold-title">До встречи на балу!</h2>
+        <p>Наряди улыбку, захвати хорошее настроение<br>и приходи творить эту сказку вместе с нами.</p>
+        <a class="gold-button" href="#home">Вернуться к началу <span>↑</span></a>
+      </div>
+      <footer>С любовью и волшебством · День рождения Алисы · 2027</footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
